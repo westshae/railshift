@@ -1,0 +1,28 @@
+{
+  "name": "railshift",
+  "version": "0.1.0",
+  "description": "Transpiles Rails + Graphiti (+ Sorbet/Tapioca) applications to TypeScript",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "railshift": "src/cli.ts"
+  },
+  "engines": {
+    "bun": ">=1.5"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@ruby/prism": "^2.3.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@ruby/3.4-wasm-wasi": "^2.11.1",
+    "@ruby/wasm-wasi": "^2.11.1",
+    "@types/bun": "^1.5.0"
+  },
+  "scripts": {
+    "test": "bun test/all.ts",
+    "test:ruby": "bun test/ruby.ts",
+    "check": "bun check --no-script -p ."
+  }
+}
